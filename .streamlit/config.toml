@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#0E8388"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F7FA"
+textColor = "#0B2447"
+font = "sans serif"
+
+[server]
+# Mind AI's own port (8501-8504 are used by other portfolio apps: SQL Agent, AI Researcher, Socratic).
+port = 8520
+headless = false

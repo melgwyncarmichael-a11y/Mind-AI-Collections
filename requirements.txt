@@ -1,0 +1,31 @@
+# Mind AI Collections — runtime dependencies. Requires Python >= 3.11.
+# Install:  python3 -m pip install -r requirements.txt
+# For an exact, reproducible set of the validated versions, use requirements.lock.
+
+# --- LLM providers (toggle with LLM_PROVIDER; see config/agent_config.py) ---
+openai>=1.40.0            # DeepSeek (default) via the OpenAI-compatible API
+anthropic>=0.40.0         # Claude (switch to this before any real debtor data)
+
+# --- orchestration ---
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# --- ML + data ---
+scikit-learn>=1.5.0
+pandas>=2.2.0
+numpy>=1.26.0             # no upper cap — works with numpy 2.x (validated on 2.4)
+
+# --- dashboard ---
+streamlit>=1.38.0
+altair>=5.0               # used by dashboard charts (also a Streamlit dep)
+
+# --- config / utils ---
+python-dotenv>=1.0.0
+
+# --- dev / test ---
+pytest>=8.0
+
+# --- optional: ad-hoc analysis notebooks (not required to run the app) ---
+# jupyter>=1.1.0
+# matplotlib>=3.9.0
+# seaborn>=0.13.0

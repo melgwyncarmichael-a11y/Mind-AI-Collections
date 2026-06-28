@@ -1,0 +1,28 @@
+# --- secrets (NEVER commit) ---
+.env
+.env.*
+.streamlit/secrets.toml
+
+# --- generated data / models / reports ---
+data/collections.db
+data/collections.db-wal
+data/collections.db-shm
+data/models/
+reports/
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- venv (if you add one) ---
+venv/
+.venv/
+
+# --- os / editor ---
+.DS_Store
+
+# internal session handoff (not for the public repo)
+CONTEXT.md

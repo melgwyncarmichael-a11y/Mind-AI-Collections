@@ -1,0 +1,14 @@
+# requirements.lock — exact validated versions (generated). For reproducible installs.
+# Regenerate after upgrading: see comment in requirements.txt.
+
+openai==2.37.0
+anthropic==0.103.1
+langgraph==1.2.0
+langchain-core==1.4.0
+scikit-learn==1.8.0
+pandas==3.0.3
+numpy==2.4.6
+streamlit==1.57.0
+altair==6.1.0
+python-dotenv==1.2.2
+pytest==9.1.0
